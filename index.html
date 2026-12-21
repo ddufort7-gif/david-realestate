@@ -440,8 +440,10 @@ footer{background:var(--ink2);color:rgba(255,255,255,.7);padding:3rem 0 2rem;fon
         <input name="Phone" type="tel" placeholder="Phone" aria-label="Phone" />
         <input name="Email" type="email" placeholder="Email" aria-label="Email" required />
         <input type="hidden" name="Lead Type" value="Valuation" />
-        <button type="submit">Get My Home Value</button>
-<p class="value-note">By providing your phone number and submitting this form, you agree to receive text messages from David Dufort, REALTOR® (Aethelgard LLC) about your home valuation request and real estate services. Message frequency varies. Msg & data rates may apply. Reply STOP to opt out, HELP for help. Consent is not a condition of purchase.</p>
+        <label class="value-note"><input type="checkbox" name="sms_consent" value="yes"> Text me about my home valuation request.</label>
+<label class="value-note"><input type="checkbox" name="sms_promo" value="yes"> Also text me occasional San Diego market updates. (Separate from my valuation request.)</label>
+<button type="submit">Get My Home Value</button>
+<p class="value-note">By checking a text-message box above and submitting this form, you agree to receive text messages from David Dufort, REALTOR® (Aethelgard LLC) as described in the box you checked. Message frequency varies. Message and data rates may apply. Reply STOP to opt out, HELP for help. Consent is not a condition of purchase. <a href="privacy-policy.html">Privacy Policy</a> · <a href="sms-terms.html">SMS Terms</a></p>
 
       </form>
     </div>
